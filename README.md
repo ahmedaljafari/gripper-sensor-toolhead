@@ -70,6 +70,10 @@ Native KiCad 10.0 project (file format 20260101) with a schematic, a PCB and fab
 - **Load-cell ADC: NAU7802 chosen of "NAU7802/HX711".** The HX711 has no I²C, and the brief asks for I²C taps to U5.
 - **Part status.** The MP1584EN is marked *not recommended for new designs* by MPS. It is used here because the brief names it.
 
+### Known limit: input surges
+
+The TVS does not fully protect the buck converter. D2 (SMBJ28A) starts to conduct at 31.1 V or more and clamps at up to 45.4 V at its rated pulse current, while U1 (MP1584EN) has an absolute maximum input of 30 V (28 V recommended). A surge on the 24 V line can therefore damage U1 before D2 limits it. Until this is changed, use a clean 24 V supply without motors or relays on the same line. For a revision, use a buck converter rated above the clamping voltage.
+
 ## PCB
 
 - **Outline.** 45 × 35 mm rounded rectangle with 3 mm corner radius.
