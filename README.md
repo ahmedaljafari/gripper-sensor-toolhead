@@ -139,3 +139,9 @@ The overall `project_quality_gate` verdict is FAIL. Each FAIL comes from a heuri
   - Mounting holes, test points, fiducials and JP1 are flat copper features and need no models.
 - Some silkscreen reference designators were hidden where there was no room. Every reference still appears on the F.Fab / B.Fab layers and in the assembly CPL.
 - A few signal traces run on In2 between the power pours, because the board is too dense to route everything on the outer layers. The In2 pours for +3V3, +5V and +24V_PROT stay continuous around them.
+
+## License
+
+Copyright (c) 2026 Ahmed Osama Mohamed Ibrahim.
+
+This project is licensed under the [CERN Open Hardware Licence Version 2 - Permissive](LICENSE) (`CERN-OHL-P-2.0`). You may use, modify, make and sell it if you keep the copyright and licence notices. It comes with no warranty.
