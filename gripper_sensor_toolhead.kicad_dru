@@ -1,0 +1,11 @@
+(version 1)
+(rule "Power_24V track width (min 0.35 mm)"
+  (condition "A.NetClass == 'Power_24V'")
+  (constraint track_width (min 0.35mm) (opt 0.5mm)))
+(rule "CAN_Diff track width"
+  (condition "A.NetClass == 'CAN_Diff'")
+  (constraint track_width (min 0.2mm) (opt 0.25mm)))
+(rule "VL53L0X optical window: no silkscreen"
+  (condition "A.insideArea('TOF_WINDOW')")
+  (layer F.SilkS)
+  (constraint disallow text graphic))

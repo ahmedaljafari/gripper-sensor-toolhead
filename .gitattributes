@@ -1,0 +1,7 @@
+* text=auto
+*.kicad_* -text
+*.step -text
+*.png binary
+*.pdf binary
+*.zip binary
+fab/** -text

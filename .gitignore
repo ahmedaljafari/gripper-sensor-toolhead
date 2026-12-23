@@ -1,0 +1,10 @@
+# KiCad local state and backups
+*.kicad_prl
+*-backups/
+_autosave-*
+~*.lck
+*.lck
+fp-info-cache
+# Local tool reports (contain machine paths)
+output/
+/erc.rpt

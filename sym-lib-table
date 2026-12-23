@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Gripper")(type "KiCad")(uri "${KIPRJMOD}/Gripper.kicad_sym")(options "")(descr "Project symbols: MP1584EN, NAU7802, BMI270"))
+)
